@@ -28,3 +28,4 @@ The focus is on proper time-series preprocessing, avoiding data leakage, and eva
 - This project is not intended as a trading strategy
 
 ## Repository Structure
+LSTM
